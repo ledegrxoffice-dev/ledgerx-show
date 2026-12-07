@@ -31,9 +31,20 @@ ledgerx-site/
 │     ├─ ad-clarity.jpg    # الثالث
 │     ├─ ad-startup.jpg    # الرابع
 │     ├─ ad-allinone.jpg   # الخامس
-│     └─ favicon.svg       # أيقونة الموقع
+│     ├─ logo-mark.png     # اللوجو المستخدم في الهيدر والفوتر
+│     ├─ favicon-32.png    # أيقونة الموقع
+│     ├─ favicon-64.png    # أيقونة الموقع (دقة أعلى)
+│     ├─ apple-touch-icon.png # أيقونة الهاتف
+│     └─ logo-social.jpg   # صورة المشاركة على السوشيال
 └─ README.md
 ```
+
+## تغيير اللوجو
+
+- اللوجو الظاهر في الهيدر والفوتر: `assets/img/logo-mark.png` (مربع أبيض بحواف دائرية بداخله شعار X).
+  استبدل الملف بصورة مربعة 256×256 بنفس الاسم.
+- أيقونة المتصفح (favicon): `favicon-32.png` و`favicon-64.png` و`apple-touch-icon.png`.
+- صورة المشاركة على السوشيال: `logo-social.jpg` (1200×630).
 
 ## كيف تعدّل
 

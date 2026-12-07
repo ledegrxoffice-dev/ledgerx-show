@@ -236,23 +236,20 @@ svg {
 }
 
 .brand__mark {
-  display: grid;
-  place-items: center;
+  display: block;
   flex: 0 0 auto;
-  width: 40px;
-  height: 40px;
-  border-radius: var(--radius-md);
-  background: var(--blue-600);
-  color: #fff;
-  font-family: var(--font-body);
-  font-size: 18px;
-  font-weight: 700;
-  line-height: 1;
-  transition: box-shadow 0.25s ease;
+  width: 48px;
+  height: 48px;
+  border-radius: 13px;
+  background: #fff;
+  object-fit: contain;
+  box-shadow: 0 1px 3px rgb(16 24 40 / 0.12);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
 }
 
 .brand:hover .brand__mark {
-  animation: logo-glow 1.4s ease-in-out infinite;
+  transform: translateY(-1px) scale(1.04);
+  box-shadow: 0 8px 18px rgb(16 24 40 / 0.16);
 }
 
 .brand__name {
@@ -802,10 +799,9 @@ svg {
 }
 
 .footer__mark {
-  width: 32px;
-  height: 32px;
-  border-radius: var(--radius-sm);
-  font-size: 16px;
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
 }
 
 .footer__brand-name {
@@ -1238,16 +1234,6 @@ body.is-locked {
   to {
     opacity: 1;
     transform: none;
-  }
-}
-
-@keyframes logo-glow {
-  0%,
-  100% {
-    box-shadow: 0 0 0 0 rgb(21 93 252 / 0.45);
-  }
-  50% {
-    box-shadow: 0 0 0 8px rgb(21 93 252 / 0);
   }
 }
 
