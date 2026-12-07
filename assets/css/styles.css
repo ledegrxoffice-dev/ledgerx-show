@@ -514,12 +514,14 @@ svg {
   border-radius: var(--radius-xl);
   background: #fff;
   box-shadow: var(--shadow-lg);
-  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  transition: transform 0.3s ease, box-shadow 0.3s ease, background-color 0.35s ease;
 }
 
-.ad-card:hover {
+.ad-card:hover,
+.ad-card:focus-within {
   transform: translateY(-4px);
   box-shadow: var(--shadow-2xl);
+  background-color: color-mix(in srgb, var(--accent) 22%, #fff);
 }
 
 .ad-card__media {
@@ -537,7 +539,8 @@ svg {
   transition: transform 0.5s ease;
 }
 
-.ad-card:hover .ad-card__media img {
+.ad-card:hover .ad-card__media img,
+.ad-card:focus-within .ad-card__media img {
   transform: scale(1.05);
 }
 
@@ -545,14 +548,16 @@ svg {
   content: "";
   position: absolute;
   inset: 0;
-  background: linear-gradient(to top, rgb(0 0 0 / 0.3), transparent);
+  background: var(--accent);
+  mix-blend-mode: multiply;
   opacity: 0;
-  transition: opacity 0.3s ease;
+  transition: opacity 0.35s ease;
   pointer-events: none;
 }
 
-.ad-card:hover .ad-card__media::after {
-  opacity: 1;
+.ad-card:hover .ad-card__media::after,
+.ad-card:focus-within .ad-card__media::after {
+  opacity: 0.32;
 }
 
 .ad-card__body {
@@ -571,7 +576,8 @@ svg {
   transition: width 0.3s ease;
 }
 
-.ad-card:hover .ad-card__rule {
+.ad-card:hover .ad-card__rule,
+.ad-card:focus-within .ad-card__rule {
   width: 80px;
 }
 
