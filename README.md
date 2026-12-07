@@ -2,6 +2,10 @@
 
 نسخة ثابتة (HTML/CSS/JS) من صفحة **Ledger X**، مفتوحة بالكامل للتعديل، وبدون أي سكربتات تحليلات أو محرّر من Manus.
 
+- **الموقع المباشر:** https://ledegrxoffice-dev.github.io/ledgerx-show/
+- **المستودع:** https://github.com/ledegrxoffice-dev/ledgerx-show
+- **الفرع:** `main` (المجلد الجذر) — أي `push` على `main` بيحدّث الموقع تلقائياً خلال دقيقة.
+
 ## المحتوى
 
 - الهيدر مع الاسم واللوجو `X` كما هو.
